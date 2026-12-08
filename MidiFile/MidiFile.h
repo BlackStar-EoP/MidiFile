@@ -27,7 +27,7 @@ public:
 				parse_track_chunks(m_track_chunks, data, m_header_chunk.get_num_tracks(), header_location);
 			}
 		}
-		delete data;
+		delete[] data;
 		calculate_real_times();
 	}
 
